@@ -1,0 +1,1 @@
+import{readFileSync}from"node:fs";const l=readFileSync(0,"utf8").split("\n");if(l.at(-1)==="")l.pop();l.sort((a,b)=>(a.split("\t")[1]??"").localeCompare(b.split("\t")[1]??"",undefined,{numeric:true}));process.stdout.write(l.join("\n")+(l.length?"\n":""));
